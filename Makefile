@@ -10,7 +10,7 @@ DEV_IMG:=$(TMP_DIR)/.dev-img
 
 ALL_SCRIPTS:=./$(BIN_DIR)/* ./lib/*
 
-SHELLCHECK_OPTS:='--enable=avoid-nullary-conditions --enable=deprecate-which --enable=quote-safe-variables --enable=require-variable-braces --enable=useless-use-of-cat'
+SHELLCHECK_OPTS:='--enable=add-default-case --enable=avoid-negated-conditions --enable=avoid-nullary-conditions --enable=deprecate-which --enable=quote-safe-variables --enable=require-double-brackets --enable=require-double-equals --enable=require-variable-braces --enable=useless-use-of-cat'
 
 .PHONY: default
 default: help
