@@ -65,7 +65,7 @@ _validate_checksum() {
 check_env_var() {
 	local -r name="$1"
 
-	if [ -z "${!name}" ]; then
+	if [[ -z ${!name} ]]; then
 		_error "missing environment variable '${name}'"
 		return 1
 	fi
@@ -193,8 +193,8 @@ install_version() {
 		return 1
 	}
 
-	if [ -n "${download_path}" ]; then
-		cp -r "${download_path}/${src_dir_name}" "${install_path}"
+	if [[ -n ${download_path} ]]; then
+		cp -R "${download_path}/${src_dir_name}" "${install_path}"
 	fi
 
 	${python_command} -m venv "${venv_path}" || {
