@@ -15,7 +15,7 @@ jobs:
       pull-requests: write # To open a Pull Request
     steps:
       - name: Update tooling
-        uses: ericcornelissen/tool-versions-update-action/pr@d5233b4cea938951f384776ba2a4c82b31c98e98 # v2.2.4
+        uses: ericcornelissen/tool-versions-update-action/pr@v2.2.4
         with:
           commit-message: Bump {{updated-tools}} from {{updated-old-versions}} to {{updated-new-versions}}
           labels: dependencies
