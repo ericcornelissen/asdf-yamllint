@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: MIT
 
-echo "awk
+echo 'awk
 bash
 command
 cp
@@ -14,4 +14,5 @@ rm
 sed
 shasum / sha256sum
 sort
-tar"
+tar
+xargs'
