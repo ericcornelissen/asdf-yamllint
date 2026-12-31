@@ -3,12 +3,12 @@
 # Docs: https://gh.io/actions-lockfile
 version: 'v0.0.3'
 workflows:
+    '.github/workflows/bump.yml':
+        - 'ericcornelissen/tool-versions-update-action@v2.2.4'
     '.github/workflows/check.yml':
         - 'actions/checkout@v7.0.0'
         - 'asdf-vm/actions@v4.0.1'
         - 'github/codeql-action@v4.38.0'
-    '.github/workflows/nightly.yml':
-        - 'ericcornelissen/tool-versions-update-action@v2.2.4'
     '.github/workflows/publish.yml':
         - 'actions/checkout@v7.0.0'
         - 'ncipollo/release-action@v1.21.0'
