@@ -35,9 +35,9 @@ disclosure.
 All advisories are listed in the table below, ordered most to least recent by
 publication date.
 
-| ID               | Date       | Affected version(s) | Patched version(s) |
-| :--------------- | :--------- | :------------------ | :----------------- |
-| -                | -          | -                   | -                  |
+| ID               | Date       | Affected version(s) | Patched version(s) | Credit |
+| :--------------- | :--------- | :------------------ | :----------------- | :----- |
+| -                | -          | -                   | -                  | -      |
 
 ## Acknowledgments
 
