@@ -11,14 +11,6 @@
     {
       "matchManagers": ["asdf"],
       "enabled": false
-    },
-    {
-      "groupName": "asdf-vm/actions",
-      "matchPackageNames": ["asdf-vm/actions/*"]
-    },
-    {
-      "groupName": "github/codeql-action",
-      "matchPackageNames": ["github/codeql-action/*"]
     }
   ]
 }
