@@ -3,14 +3,14 @@
   "labels": ["dependencies"],
   "packageRules": [
     {
+      "matchManagers": ["asdf"],
+      "enabled": false
+    },
+    {
       "matchManagers": ["github-actions"],
       "schedule": "* 0-4 * * 1-5",
       "minimumReleaseAge": "7 days",
       "prConcurrentLimit": 1
-    },
-    {
-      "matchManagers": ["asdf"],
-      "enabled": false
     }
   ]
 }
