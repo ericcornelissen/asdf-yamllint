@@ -32,7 +32,7 @@ To be able to use this plugin you need at least the following:
 - Either `python3` or `python`
 - Either `shasum` or `sha256sum`
 - Unix utilities: `awk`, `bash`, `command`, `cp`, `curl`, `dirname`, `jq`,
-  `mkdir`, `rm`, `sed`, `sort`, and `tar`
+  `mkdir`, `rm`, `sed`, `sort`, `tar` and `xargs`
 
 ## License
 

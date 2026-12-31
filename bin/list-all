@@ -8,4 +8,4 @@ plugin_dir=$(dirname "$(dirname "${current_script_path}")")
 # shellcheck source=./lib/common.sh
 source "${plugin_dir}/lib/common.sh"
 
-list_versions
+list_versions | xargs echo
