@@ -38,7 +38,7 @@ To be able to contribute you need the following tooling:
 ## AI Use Policy
 
 This project does not accept AI contributions. Such submissions will be closed
-directly. If there was a misjudgement, leave a comment on the closed item
+directly. If there was a misjudgement, leave a comment on the closed item.
 
 If you find yourself wondering if what you're submitting is an AI contribution,
 it probably is.
