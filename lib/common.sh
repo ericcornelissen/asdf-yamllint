@@ -1,7 +1,7 @@
 # shellcheck shell=bash
 # SPDX-License-Identifier: MIT
 
-base_url="https://pypi.org/pypi/yamllint"
+base_url='https://pypi.org/pypi/yamllint'
 
 _error() {
 	local -r msg="$1"

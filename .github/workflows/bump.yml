@@ -1,14 +1,14 @@
-name: Nightly
+name: Bump
 on:
   schedule:
-    - cron: 0 3 * * *
+    - cron: 0 0 1 * *
   workflow_dispatch: ~
 
 permissions: read-all
 
 jobs:
   tooling:
-    name: Update tooling
+    name: Tooling
     runs-on: ubuntu-26.04
     permissions:
       contents: write # To push a commit

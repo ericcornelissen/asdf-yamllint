@@ -29,10 +29,13 @@ asdf install yamllint 1.29.0
 
 To be able to use this plugin you need at least the following:
 
+- `bash`
+- `curl`
+- `jq`
 - Either `python3` or `python`
 - Either `shasum` or `sha256sum`
-- Unix utilities: `awk`, `bash`, `command`, `cp`, `curl`, `dirname`, `jq`,
-  `mkdir`, `rm`, `sed`, `sort`, `tar` and `xargs`
+- Unix utilities: `awk`, `chmod`, `command`, `cp`, `dirname`, `mkdir`, `rm`,
+  `sed`, `sort`, `tar` and `xargs`
 
 ## License
 
